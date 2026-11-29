@@ -3,6 +3,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.routes import health_route, home_route
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="FastAPI Template",
     description="A template for FastAPI projects",
